@@ -12,15 +12,15 @@ Whether you’re building internal tools, SaaS products, or participating in hac
 
 ✨ Features
 
-📸 Automatic Screenshots – Capture every important step or page interaction.
+📸 Automatic Screenshots – Capture every important step or page interaction..
 
-📝 Step-by-Step Instructions – Extracts relevant text for clear guidance.
+📝 Step-by-Step Instructions – Extracts relevant text for clear guidance..
 
-🤖 Smart Organization – AI-assisted structuring of steps for readability.
+🤖 Smart Organization – AI-assisted structuring of steps for readability..
 
-📄 PDF Export – Generate professional manuals ready for sharing.
+📄 PDF Export – Generate professional manuals ready for sharing..
 
-🌐 Universal Compatibility – Works across web applications and interfaces.
+🌐 Universal Compatibility – Works across web applications and interfaces..
 
 
 🛠️ Tech Stack
