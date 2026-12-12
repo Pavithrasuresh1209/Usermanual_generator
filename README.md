@@ -18,7 +18,7 @@ Whether you’re building internal tools, SaaS products, or participating in hac
 
 🤖 Smart Organization – AI-assisted structuring of steps for readability.
 
-📄 PDF Export – Generate professional manuals ready for sharing.
+📄 PDF Export – Generates professional manual ready for sharing.
 
 🌐 Universal Compatibility – Works across web applications and interfaces.
 
